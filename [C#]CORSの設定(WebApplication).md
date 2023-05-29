@@ -1,0 +1,1 @@
+ * [MSDN](https://learn.microsoft.com/ja-jp/aspnet/core/security/cors?view=aspnetcore-7.0)

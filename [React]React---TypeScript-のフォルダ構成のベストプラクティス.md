@@ -6,6 +6,8 @@ src/
   |    |    |- Component1.tsx
   |    |    |- Component1.css
   |    |    |- Component1.test.tsx
+  │    │    └── images
+  │    │           └── logo.jpg
   |    |
   |    |- Component2/
   |    |    |- Component2.tsx
@@ -17,6 +19,8 @@ src/
   |    |    |- Page1.tsx
   |    |    |- Page1.css
   |    |    |- Page1.test.tsx
+  │    │    └── images
+  │    │           └── banner.jpg
   |    |
   |    |- Page2/
   |    |    |- Page2.tsx
